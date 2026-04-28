@@ -1,0 +1,1 @@
+import{a9 as r}from"./index-D-e50gnW.js";const n={getList(s){return r.get("/signals",{params:s})},mark(s,t){return r.put(`/signals/${s}/mark`,t)},getAccuracy(s){return r.get("/signals/accuracy",{params:s})},getPushConfigs(){return r.get("/signals/push-config")},updatePushConfig(s){return r.put("/signals/push-config",s)}};export{n as s};

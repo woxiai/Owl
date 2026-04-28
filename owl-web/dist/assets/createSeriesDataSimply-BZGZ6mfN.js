@@ -1,0 +1,1 @@
+import{m as t,o as c,aX as m,ad as o}from"./installCanvasRenderer-CC9MtOc1.js";function S(e,a,n){a=t(a)&&{coordDimensions:a}||c({encodeDefine:e.getEncode()},a);var r=e.getSource(),s=m(r,a).dimensions,i=new o(s,e);return i.initData(r,n),i}export{S as c};
